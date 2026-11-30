@@ -24,3 +24,12 @@ spring:
           batch_size: 50
         order_inserts: true
         order_updates: true
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+app:
+  storage:
+    base-dir: ./uploads

@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:8080/api/documents
+description: ""
+url: http://localhost:8080/api/documents
+method: GET
+headers:
+  X-User-Id: 05a173f5-e6c7-47ee-bae9-c2cd08bfe5ab
+order: 1000

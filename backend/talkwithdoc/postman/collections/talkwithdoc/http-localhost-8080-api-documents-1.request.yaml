@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:8080/api/documents
+description: ""
+url: http://localhost:8080/api/documents
+method: POST
+headers:
+  X-User-Id: 05a173f5-e6c7-47ee-bae9-c2cd08bfe5ab
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src:
+        - /Users/rajdeepchauhan/Downloads/Rajdeep_Chauhan_Resume.pdf
+      description: ""
+      disabled: false
+order: 3000
