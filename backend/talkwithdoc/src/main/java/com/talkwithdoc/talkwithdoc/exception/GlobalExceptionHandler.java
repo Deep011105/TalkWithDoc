@@ -1,5 +1,6 @@
 package com.talkwithdoc.talkwithdoc.exception;
 
+import com.talkwithdoc.talkwithdoc.service.parsing.ParsingException;
 import com.talkwithdoc.talkwithdoc.service.storage.FileStorageException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;
@@ -43,5 +44,10 @@ public class GlobalExceptionHandler {
     ProblemDetail missingHeader(MissingRequestHeaderException ex) {
         return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST,
                 "Missing required header: " + ex.getHeaderName());
+    }
+
+    @ExceptionHandler(ParsingException.class)
+    ProblemDetail parsing(ParsingException ex) {
+        return ProblemDetail.forStatusAndDetail(HttpStatus.UNPROCESSABLE_ENTITY, ex.getMessage());
     }
 }

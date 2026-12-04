@@ -33,3 +33,8 @@ spring:
 app:
   storage:
     base-dir: ./uploads
+
+logging:
+  level:
+    org.apache.pdfbox: ERROR
+    org.apache.fontbox: ERROR

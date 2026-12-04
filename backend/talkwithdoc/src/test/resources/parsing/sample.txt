@@ -1,0 +1,15 @@
+Project Overview
+
+TalkWithDoc is a multi-tenant document assistant that ingests uploaded
+files, extracts clean text, and splits each document into searchable
+chunks for question answering. Every multi-
+tenant workspace keeps its own isolated index.
+
+Key Requirements
+
+1. Extract text accurately without losing paragraph boundaries or impor-
+tant domain terms.
+2. Preserve structured lists so downstream chunkers do not merge items:
+- Support PDF documents with running headers and footers.
+- Support DOCX files containing headings, lists, and tables.
+- Reject scanned PDFs that have no extractable text layer.
